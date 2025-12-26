@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>New Year Postcard 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Controls -->
+  <div class="controls">
+    <h2>✍️ Customize Your Card</h2>
+
+    <textarea id="msgInput" placeholder="Type your New Year message here..."></textarea>
+
+    <input id="nameInput" type="text" placeholder="Your name 💕">
+
+    <div class="stickers">
+      <span onclick="addSticker('🎉')">🎉</span>
+      <span onclick="addSticker('💖')">💖</span>
+      <span onclick="addSticker('✨')">✨</span>
+      <span onclick="addSticker('🧸')">🧸</span>
+      <span onclick="addSticker('🎆')">🎆</span>
+      <span onclick="addSticker('🌸')">🌸</span>
+    </div>
+  </div>
+
+  <!-- Postcard -->
+  <div class="postcard" id="card">
+    <h1>Happy New Year 🎊</h1>
+
+    <p id="cardMsg">
+      May your year be filled with smiles,<br>
+      dreams, and soft magic 💫
+    </p>
+
+    <div id="stickerArea"></div>
+
+    <p class="from">
+      With love,<br>
+      <span id="cardName">Eeshika</span>
+    </p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
